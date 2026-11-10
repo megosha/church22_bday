@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Конференция «Укрепляясь в вере». Церковь «Благословение», Барнаул, 6–8 ноября</title>
-<meta name="description" content="Конференция «Укрепляясь в вере», 6–8 ноября, Барнаул, пр. Комсомольский, 80. Церковь «Благословение».">
+<meta name="description" content="Конференция «Укрепляясь в вере», 6–8 ноября, Барнаул. Церковь «Благословение». Видео на Rutube и аудио проповеди для прослушивания и скачивания.">
 <meta property="og:title" content="Конференция «Укрепляясь в вере», Барнаул, 6–8 ноября">
-<meta property="og:description" content="Церковь «Благословение», пр. Комсомольский, 80. Расписание служений и как добраться.">
+<meta property="og:description" content="Церковь «Благословение», Барнаул. Записи конференции: смотрите видео и слушайте проповеди онлайн.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#080303">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%220%22%20y1=%220%22%20x2=%221%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23FF8A3A%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23E2401B%22/%3E%3C/linearGradient%3E%3CradialGradient%20id=%22b%22%20cx=%22.5%22%20cy=%22.85%22%20r=%22.8%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%236c1a10%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%230A0302%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect%20width=%2264%22%20height=%2264%22%20rx=%2214%22%20fill=%22url(%23b)%22/%3E%3Cpath%20d=%22M14%2054V28C14%2017.5%2022%209%2032%209s18%208.500%2018%2019v26z%22%20fill=%22url(%23g)%22/%3E%3Cpath%20d=%22M29%2020h6v9h9v6h-9v13h-6V35h-9v-6h9z%22%20fill=%22%23FFF1E6%22/%3E%3C/svg%3E">
@@ -216,8 +216,54 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
 .totop .pr{fill:none;stroke:url(#totop-g);stroke-width:3;stroke-linecap:round;transform:rotate(-90deg);transform-origin:28px 28px}
 .totop .ar{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 
+/* ---------- Баннер: конференция прошла ---------- */
+.status{margin-top:clamp(26px,5vw,44px);font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(1.15rem,3vw,1.6rem);color:var(--cream);text-shadow:0 2px 18px rgba(8,3,3,.55);animation:up .9s .3s ease-out both}
+.hero-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px;animation:up .9s .4s ease-out both}
+.hero-btns .btn{min-width:200px;text-align:center}
+
+/* ---------- Записи конференции ---------- */
+.records{padding-top:clamp(56px,8vw,96px)}
+.rec-lead{color:var(--muted);font-size:1.15rem;max-width:56ch;margin:-.2em 0 36px}
+.vid{padding:2px;border-radius:24px;background:linear-gradient(135deg,var(--orange),var(--ember) 60%,#6c1a10)}
+.vid-in{border-radius:22px;background:#150805;padding:clamp(24px,4vw,36px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px}
+.vid-in h3{font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:clamp(1.6rem,4vw,2.2rem);line-height:1.1;letter-spacing:.02em}
+.vid-in p{color:var(--muted);margin-top:.35em}
+.vid-in .btn{display:inline-flex;align-items:center;gap:10px}
+.vid-in .btn svg{width:18px;height:18px}
+.aud-h{font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:.02em;margin:clamp(40px,6vw,64px) 0 6px}
+.aud-s{color:var(--muted);margin-bottom:18px}
+.tracks{list-style:none;padding:0}
+.trk{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;align-items:center;padding:22px 2px;border-top:1px solid var(--line)}
+.trk:last-child{border-bottom:1px solid var(--line)}
+.play{width:56px;height:56px;border:0;border-radius:50%;padding:0;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--orange),var(--ember));display:grid;place-items:center;transition:filter .2s,transform .2s;flex:none}
+.play:hover{filter:brightness(1.12)}
+.play:active{transform:scale(.94)}
+.play svg{width:24px;height:24px;grid-area:1/1}
+.play .i-pause{display:none}
+.trk.playing .play .i-play{display:none}
+.trk.playing .play .i-pause{display:block}
+.day{font-size:.88rem;color:var(--muted);letter-spacing:.03em}
+.who{display:block;font-family:var(--display);font-weight:600;text-transform:uppercase;font-size:clamp(1.35rem,3.6vw,1.8rem);line-height:1.15;letter-spacing:.02em}
+.trk.playing .who{color:var(--orange)}
+.ctl{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.seek{flex:1 1 220px;min-width:0;height:22px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--pct:0%}
+.seek::-webkit-slider-runnable-track{height:6px;border-radius:3px;background:linear-gradient(90deg,var(--orange) var(--pct),rgba(255,241,230,.2) var(--pct))}
+.seek::-moz-range-track{height:6px;border-radius:3px;background:rgba(255,241,230,.2)}
+.seek::-moz-range-progress{height:6px;border-radius:3px;background:var(--orange)}
+.seek::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--cream);border:0;margin-top:-5px;box-shadow:0 0 0 3px rgba(255,122,47,.35)}
+.seek::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--cream);border:0;box-shadow:0 0 0 3px rgba(255,122,47,.35)}
+.tm{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.92rem;min-width:7.2em}
+.spd,.dl{font:inherit;font-size:.9rem;font-weight:700;color:var(--cream);background:transparent;border:1.5px solid rgba(255,241,230,.4);border-radius:999px;padding:7px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;line-height:1.2}
+.spd:hover,.dl:hover{background:rgba(255,241,230,.1)}
+.dl svg{width:15px;height:15px}
+.dl.watch,.dl.watch:hover{background:linear-gradient(135deg,var(--orange),var(--ember));border-color:transparent;color:#fff}
+.dl.watch:hover{filter:brightness(1.12)}
+.trk .err{display:none;grid-column:1/-1;color:var(--gold);font-size:.95rem}
+.trk.bad .err{display:block}
+@media(max-width:560px){.ctl{column-gap:8px}.spd,.dl{padding:7px 12px;font-size:.86rem;gap:6px}.hero-btns .btn{flex:1 1 100%}.vid-in .btn{width:100%;justify-content:center}}
+
 @media(prefers-reduced-motion:reduce){
-  .glow,.streak,h1,.meta,.pill,.verse{animation:none}
+  .glow,.streak,h1,.meta,.pill,.verse,.status,.hero-btns{animation:none}
   .totop{transition:none}
   html{scroll-behavior:auto}
 }
@@ -235,7 +281,11 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
     <div class="kicker"><i></i><span>Конференция</span><i></i></div>
     <h1><span>Укрепляясь</span><span>в вере</span></h1>
     <div class="meta"><span>6–8 ноября</span><i></i><span>Церковь Благословение</span></div>
-    <div class="pill"><div><b>г. Барнаул</b><span>пр. Комсомольский, 80</span></div></div>
+    <p class="status">Конференция прошла. Спасибо, что были с нами!</p>
+    <div class="hero-btns">
+      <a class="btn fill" href="#records">Записи конференции</a>
+      <a class="btn line" href="https://rutube.ru/plst/1904433" target="_blank" rel="noopener">Видео на Rutube</a>
+    </div>
     <p class="verse">Церкви укреплялись в вере, и число уверовавших с каждым днём увеличивалось.<b>Деяния 16:5</b></p>
   </div>
 </header>
@@ -255,6 +305,109 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
 </div>
 
 <main>
+<!-- ===================== ЗАПИСИ КОНФЕРЕНЦИИ ===================== -->
+<section class="records" id="records">
+  <div class="wrap">
+    <h2>Записи конференции</h2>
+    <p class="rec-lead">Конференция прошла, но служения можно посмотреть и послушать в любое время.</p>
+
+    <div class="vid">
+      <div class="vid-in">
+        <div>
+          <h3>Видео на Rutube</h3>
+          <p>Все служения конференции в одном плейлисте.</p>
+        </div>
+        <a class="btn fill" href="https://rutube.ru/plst/1904433" target="_blank" rel="noopener">Смотреть плейлист<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      </div>
+    </div>
+
+    <h3 class="aud-h" id="audio">Аудио проповеди</h3>
+    <p class="aud-s">Слушайте прямо на сайте или скачайте на телефон.</p>
+    <ul class="tracks">
+      <li class="trk" data-dur="2835" data-who="Анатолий Гильманов" data-day="День 1 · пятница">
+        <button class="play" type="button" aria-label="Слушать: Анатолий Гильманов, День 1 · пятница">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div><span class="day">День 1 · пятница</span><span class="who">Анатолий Гильманов</span></div>
+        <div class="ctl">
+          <input class="seek" type="range" min="0" max="2835" step="1" value="0" aria-label="Перемотка: Анатолий Гильманов">
+          <span class="tm">0:00 / 47:15</span>
+          <button class="spd" type="button" aria-label="Скорость воспроизведения">1×</button>
+          <a class="dl watch" href="https://rutube.ru/video/c4544829a549ba06c2bacfbbe493ba2e/" target="_blank" rel="noopener" aria-label="Смотреть видео на Rutube: Анатолий Гильманов, День 1 · пятница"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>Смотреть</a>
+          <a class="dl" href="audio/day1-gilmanov.mp3" download="Укрепляясь в вере. День 1. Анатолий Гильманов.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Скачать, 16 МБ</a>
+        </div>
+        <p class="err">Не удалось загрузить запись. Попробуйте скачать файл или обновить страницу.</p>
+        <audio preload="none" src="audio/day1-gilmanov.mp3"></audio>
+      </li>
+      <li class="trk" data-dur="2771" data-who="Маргарита Сенокосова" data-day="День 2 · суббота">
+        <button class="play" type="button" aria-label="Слушать: Маргарита Сенокосова, День 2 · суббота">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div><span class="day">День 2 · суббота</span><span class="who">Маргарита Сенокосова</span></div>
+        <div class="ctl">
+          <input class="seek" type="range" min="0" max="2771" step="1" value="0" aria-label="Перемотка: Маргарита Сенокосова">
+          <span class="tm">0:00 / 46:11</span>
+          <button class="spd" type="button" aria-label="Скорость воспроизведения">1×</button>
+          <a class="dl watch" href="https://rutube.ru/video/f14d27224ce396a48b128bf0fa1107ea/" target="_blank" rel="noopener" aria-label="Смотреть видео на Rutube: Маргарита Сенокосова, День 2 · суббота"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>Смотреть</a>
+          <a class="dl" href="audio/day2-senokosova.mp3" download="Укрепляясь в вере. День 2. Маргарита Сенокосова.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Скачать, 16 МБ</a>
+        </div>
+        <p class="err">Не удалось загрузить запись. Попробуйте скачать файл или обновить страницу.</p>
+        <audio preload="none" src="audio/day2-senokosova.mp3"></audio>
+      </li>
+      <li class="trk" data-dur="3680" data-who="Анатолий Гильманов" data-day="День 2 · суббота">
+        <button class="play" type="button" aria-label="Слушать: Анатолий Гильманов, День 2 · суббота">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div><span class="day">День 2 · суббота</span><span class="who">Анатолий Гильманов</span></div>
+        <div class="ctl">
+          <input class="seek" type="range" min="0" max="3680" step="1" value="0" aria-label="Перемотка: Анатолий Гильманов">
+          <span class="tm">0:00 / 1:01:20</span>
+          <button class="spd" type="button" aria-label="Скорость воспроизведения">1×</button>
+          <a class="dl watch" href="https://rutube.ru/video/2f8c2c14e5b256599120a4d1f8b762be/" target="_blank" rel="noopener" aria-label="Смотреть видео на Rutube: Анатолий Гильманов, День 2 · суббота"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>Смотреть</a>
+          <a class="dl" href="audio/day2-gilmanov.mp3" download="Укрепляясь в вере. День 2. Анатолий Гильманов.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Скачать, 21 МБ</a>
+        </div>
+        <p class="err">Не удалось загрузить запись. Попробуйте скачать файл или обновить страницу.</p>
+        <audio preload="none" src="audio/day2-gilmanov.mp3"></audio>
+      </li>
+      <li class="trk" data-dur="3648" data-who="Сергей Сенокосов" data-day="День 2 · суббота">
+        <button class="play" type="button" aria-label="Слушать: Сергей Сенокосов, День 2 · суббота">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div><span class="day">День 2 · суббота</span><span class="who">Сергей Сенокосов</span></div>
+        <div class="ctl">
+          <input class="seek" type="range" min="0" max="3648" step="1" value="0" aria-label="Перемотка: Сергей Сенокосов">
+          <span class="tm">0:00 / 1:00:48</span>
+          <button class="spd" type="button" aria-label="Скорость воспроизведения">1×</button>
+          <a class="dl watch" href="https://rutube.ru/video/55aada30c9cfe985da3da32b8c7182a3/" target="_blank" rel="noopener" aria-label="Смотреть видео на Rutube: Сергей Сенокосов, День 2 · суббота"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>Смотреть</a>
+          <a class="dl" href="audio/day2-senokosov.mp3" download="Укрепляясь в вере. День 2. Сергей Сенокосов.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Скачать, 21 МБ</a>
+        </div>
+        <p class="err">Не удалось загрузить запись. Попробуйте скачать файл или обновить страницу.</p>
+        <audio preload="none" src="audio/day2-senokosov.mp3"></audio>
+      </li>
+      <li class="trk" data-dur="3737" data-who="Сергей Сенокосов" data-day="День 3 · воскресенье">
+        <button class="play" type="button" aria-label="Слушать: Сергей Сенокосов, День 3 · воскресенье">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.2"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.2"/></svg>
+        </button>
+        <div><span class="day">День 3 · воскресенье</span><span class="who">Сергей Сенокосов</span></div>
+        <div class="ctl">
+          <input class="seek" type="range" min="0" max="3737" step="1" value="0" aria-label="Перемотка: Сергей Сенокосов">
+          <span class="tm">0:00 / 1:02:17</span>
+          <button class="spd" type="button" aria-label="Скорость воспроизведения">1×</button>
+          <a class="dl watch" href="https://rutube.ru/video/e153973ea74904ae8de988c3a9209aa9/" target="_blank" rel="noopener" aria-label="Смотреть видео на Rutube: Сергей Сенокосов, День 3 · воскресенье"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>Смотреть</a>
+          <a class="dl" href="audio/day3-senokosov.mp3" download="Укрепляясь в вере. День 3. Сергей Сенокосов.mp3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Скачать, 21 МБ</a>
+        </div>
+        <p class="err">Не удалось загрузить запись. Попробуйте скачать файл или обновить страницу.</p>
+        <audio preload="none" src="audio/day3-senokosov.mp3"></audio>
+      </li>
+    </ul>
+  </div>
+</section>
+
 <!-- ===================== О СОБЫТИИ ===================== -->
 <section class="about">
   <div class="wrap">
@@ -347,7 +500,7 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
     <div class="cgrid">
       <a href="https://vk.com/church22" target="_blank" rel="noopener"><span>ВКонтакте</span><span>@church22</span></a>
       <a href="https://ok.ru/church22" target="_blank" rel="noopener"><span>Одноклассники</span><span>@church22</span></a>
-      <a href="https://max.ru/join/9eAisYUkxfFqIbkCVRp4_sI49-U2PiZrIOJ5jAP5jJU" target="_blank" rel="noopener"><span>MAX</span><span>Присоединиться</span></a>
+      <a href="https://max.ru/channel_church22" target="_blank" rel="noopener"><span>MAX</span><span>Присоединиться</span></a>
     </div>
   </div>
 </section>
@@ -387,7 +540,7 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
   function done(t){cd.style.display='none';lab.style.display='none';msg.style.display='block';msg.textContent=t}
   function tick(){
     var now=Date.now(),t=start-now;
-    if(now>end){done('Спасибо, что были с нами');return}
+    if(now>end){document.querySelector('.timer').style.display='none';return}
     if(t<=0){done('Конференция идёт. Ждём вас!');return}
     el.d.textContent=Math.floor(t/864e5);
     el.h.textContent=Math.floor(t%864e5/36e5);
@@ -444,6 +597,63 @@ header.hero,.timer,main,footer{position:relative;z-index:1}
   measure();
   glow(reduce?docH*0.5:cur);
   button(cur);
+})();
+
+/* Аудиоплееры записей: один играет, остальные на паузе; перемотка, скорость, скачивание. */
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.trk'));
+  var RATES=[1,1.25,1.5,2];
+  function fmt(s){
+    if(!isFinite(s)||s<0)s=0; s=Math.floor(s);
+    var h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=s%60;
+    return (h?h+':'+(m<10?'0':'')+m:m)+':'+(c<10?'0':'')+c;
+  }
+  rows.forEach(function(row){
+    var audio=row.querySelector('audio'),play=row.querySelector('.play'),seek=row.querySelector('.seek'),
+        tm=row.querySelector('.tm'),spd=row.querySelector('.spd');
+    var total=+row.dataset.dur,ri=0,dragging=false;
+    function dur(){return isFinite(audio.duration)&&audio.duration>0?audio.duration:total}
+    function paint(cur){
+      var d=dur();
+      seek.max=d;
+      if(!dragging)seek.value=cur;
+      seek.style.setProperty('--pct',(d?cur/d*100:0)+'%');
+      tm.textContent=fmt(cur)+' / '+fmt(d);
+    }
+    play.addEventListener('click',function(){
+      if(audio.paused){
+        rows.forEach(function(r){var a=r.querySelector('audio');if(a!==audio&&!a.paused)a.pause()});
+        var pr=audio.play();
+        if(pr&&pr.catch)pr.catch(function(){row.classList.add('bad')});
+      }else audio.pause();
+    });
+    audio.addEventListener('play',function(){
+      row.classList.add('playing');row.classList.remove('bad');
+      play.setAttribute('aria-label','Пауза: '+row.dataset.who+', '+row.dataset.day);
+      if('mediaSession' in navigator&&window.MediaMetadata){
+        navigator.mediaSession.metadata=new MediaMetadata({title:row.dataset.day+'. '+row.dataset.who,artist:row.dataset.who,album:'Укрепляясь в вере'});
+        navigator.mediaSession.setActionHandler('play',function(){audio.play()});
+        navigator.mediaSession.setActionHandler('pause',function(){audio.pause()});
+        navigator.mediaSession.setActionHandler('seekbackward',function(){audio.currentTime=Math.max(0,audio.currentTime-15)});
+        navigator.mediaSession.setActionHandler('seekforward',function(){audio.currentTime=Math.min(dur(),audio.currentTime+30)});
+      }
+    });
+    function stopped(){
+      row.classList.remove('playing');
+      play.setAttribute('aria-label','Слушать: '+row.dataset.who+', '+row.dataset.day);
+    }
+    audio.addEventListener('pause',stopped);
+    audio.addEventListener('ended',function(){stopped();audio.currentTime=0;paint(0)});
+    audio.addEventListener('timeupdate',function(){paint(audio.currentTime)});
+    audio.addEventListener('loadedmetadata',function(){paint(audio.currentTime)});
+    audio.addEventListener('error',function(){row.classList.add('bad');stopped()});
+    seek.addEventListener('input',function(){dragging=true;var v=+seek.value;seek.style.setProperty('--pct',(v/dur()*100)+'%');tm.textContent=fmt(v)+' / '+fmt(dur())});
+    seek.addEventListener('change',function(){dragging=false;audio.currentTime=+seek.value});
+    spd.addEventListener('click',function(){
+      ri=(ri+1)%RATES.length;audio.playbackRate=RATES[ri];
+      spd.textContent=(RATES[ri]+'').replace('.',',')+'×';
+    });
+  });
 })();
 </script>
 </body>
